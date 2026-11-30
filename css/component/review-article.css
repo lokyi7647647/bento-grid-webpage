@@ -1,20 +1,195 @@
+/* Review Article Styles */
 .review-article {
-  background-color: #7551dc;
   padding: 2.5em 2em;
   text-align: center;
 }
 
 .review-title {
   font-size: 2.875rem;
-  letter-spacing: -4%;
-}
-
-.container {
-  width: 100%;
-  margin: 0 auto;
+  line-height: 42px;
 }
 
 .star-image-size {
-  width: 12rem;
-  height: 2rem;
+  width: 192px;
+  justify-self: center;
+}
+
+/* Growth Article Styles */
+.growth-article {
+  justify-items: center;
+}
+
+.growth-image {
+  width: 77%;
+  margin-bottom: 2.5em;
+}
+
+/* Audience Article Styles */
+
+.audience-image {
+  margin-top: 2em;
+  width: 60%;
+}
+
+/* Create Article Styles */
+.create-article {
+  padding: 2em;
+}
+
+.create-image {
+  width: 68%;
+  margin-top: 1.5em;
+}
+
+/* Ai Article Styles */
+.ai-image {
+  width: 75%;
+}
+
+/* Consistent Article Styles */
+.consistent-article {
+  height: 13.516em;
+  gap: 1em;
+}
+
+.calender-image {
+  width: 70%;
+}
+
+/* Schedule Article Styles */
+.schedule-image {
+  width: 100%;
+}
+
+/*  Styles applied to multiple articles */
+.accounts-image-size {
+  min-width: 208px;
+}
+
+.audience-article,
+.ai-article {
+  padding: 1.5em;
+}
+
+.schedule-article,
+.ai-article {
+  gap: 1.5em;
+}
+
+.accounts-image-size {
+  width: 100%;
+  display: block;
+  margin-bottom: 1em;
+}
+
+.manage-article > h1,
+.consistent-article > h1 {
+  line-height: 0.92;
+}
+
+/* .manage-article img {
+  object-fit: contain;
+} */
+
+@media (width > 400px) {
+  body {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "r r"
+      "m c"
+      "s s"
+      "g g"
+      "a a"
+      "cr ai";
+    padding: 2em;
+  }
+
+  .ai-article {
+    grid-area: ai;
+  }
+
+  .consistent-article {
+    grid-area: c;
+    height: auto;
+  }
+
+  .manage-article {
+    grid-area: m;
+  }
+
+  .review-article {
+    grid-area: r;
+    padding: 9.98% 10.54%;
+  }
+
+  .manage-article,
+  .consistent-article {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* .manage-article,
+  .consistent-article,
+  .schedule-article {} */
+
+  .manage-article > h1,
+  .consistent-article > h1,
+  .schedule-article > h1 {
+    font-size: 1.75rem;
+  }
+
+  .review-title,
+  .audience-article > h1 {
+    font-size: 3.375rem;
+  }
+
+  .create-article {
+    grid-area: cr;
+  }
+
+  .schedule-article {
+    grid-area: s;
+    padding: 4.75% 24.57%;
+  }
+
+  .growth-article {
+    grid-area: g;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    justify-items: end;
+    padding: 16px 11.9%;
+    gap: 5.8%;
+  }
+
+  .growth-image {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .growth-article > h1 {
+    font-size: 2.25rem;
+    line-height: 0.83;
+    text-align: start;
+    align-self: center;
+  }
+
+  .audience-article {
+    grid-area: a;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+
+  .audience-image {
+    grid-row: 1/ 3;
+    grid-column: 2/3;
+    justify-self: end;
+    margin-top: 0;
+    position: relative;
+    top: 5%;
+    height: 75%;
+    width: 65%;
+    object-fit: contain;
+    align-self: center;
+  }
 }

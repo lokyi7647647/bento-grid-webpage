@@ -26,14 +26,9 @@ body {
 }
 
 article {
+  width: 100%;
+  display: grid;
+  padding: 1em;
   border-radius: 0.625em;
   overflow: hidden;
-}
-
-.bg-white {
-  background-color: white;
-}
-
-article {
-  width: 100%;
 }
