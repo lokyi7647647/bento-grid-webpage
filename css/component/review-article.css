@@ -64,10 +64,6 @@
 }
 
 /*  Styles applied to multiple articles */
-.accounts-image-size {
-  min-width: 208px;
-  min-width: 316px;
-}
 
 .audience-article,
 .ai-article {
@@ -83,6 +79,7 @@
   width: 100%;
   display: block;
   margin-bottom: 1em;
+  border-radius: 3em;
 }
 
 .manage-article > h1,
@@ -160,6 +157,7 @@
     margin: 0;
     width: 100%;
     height: 100%;
+    object-fit: contain;
   }
 
   .growth-article > h1 {
@@ -185,6 +183,10 @@
     width: 65%;
     object-fit: contain;
     align-self: center;
+  }
+
+  .accounts-image-size {
+    min-width: 316px;
   }
 
   /* Multiple articles styles */
@@ -227,9 +229,8 @@
       "ai a g g";
     padding: 8.1vh 0 6.32vh;
     max-width: 1120px;
-    height: 100vh;
     margin: 0 auto;
-    grid-template-rows: auto 0.3fr 0.7fr auto;
+    grid-template-rows: auto 0.1fr 0.71fr auto;
   }
 
   :is(.create-article, .ai-article, .growth-article) > h1 {
@@ -276,7 +277,8 @@
     font-size: 3.875rem;
   }
 
-  .ai-image {
+  .ai-image,
+  .calender-image {
     width: 100%;
   }
 
@@ -301,20 +303,4 @@
   .growth-article {
     padding: 1.5em;
   }
-
-  .calender-image {
-    width: 100%;
-  }
-
-  /* main {
-    max-width: ;
-  } */
-
-  /* article {
-    align-content: start;
-  } */
-
-  /* .manage-article {
-    align-content: start;
-  } */
 }
