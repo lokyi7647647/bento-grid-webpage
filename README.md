@@ -8,14 +8,15 @@ A mobile-first social media dashboard built for the [Frontend Mentor Bento Grid 
 
 <table>
   <tr>
-    <th scope="col">Desktop</th>
-    <th scope="col">Tablet</th>
     <th scope="col">Mobile</th>
+    <th scope="col">Tablet</th>
+    <th scope="col">Desktop</th>
   </tr>
   <tr>
-    <td><img src="./screenshots/desktop.png" alt="Desktop view of the bento grid" width="460"></td>
-    <td><img src="./screenshots/tablet.png" alt="Tablet view of the bento grid" width="170"></td>
-    <td><img src="./screenshots/mobile.png" alt="Mobile view of the bento grid" width="110"></td>
+        <td><img src="./screenshots/mobile.png" alt="Mobile view of the bento grid" width="110"></td>
+        <td><img src="./screenshots/tablet.png" alt="Tablet view of the bento grid" width="170"></td>
+        <td><img src="./screenshots/desktop.png" alt="Desktop view of the bento grid" width="460"></td>
+
   </tr>
 </table>
 
