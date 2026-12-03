@@ -2,7 +2,7 @@
 
 A mobile-first social media dashboard built for the [Frontend Mentor Bento Grid challenge](https://www.frontendmentor.io/challenges/bento-grid-RMydElrlOj).
 
-<a href="https://bento-responsive.netlify.app/" target="_blank" style="font-weight: bold">View the live demo</a>
+[**View the live demo**](https://bento-responsive.netlify.app/)
 
 ## Preview
 
