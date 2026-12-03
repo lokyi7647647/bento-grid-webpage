@@ -1,6 +1,6 @@
 # Responsive Bento Grid
 
-A mobile-first social media dashboard built for the [Frontend Mentor Bento Grid challenge](https://www.frontendmentor.io/challenges/bento-grid-RMydElrlOj).
+A social media scheduling layout challenged by [Frontend Mentor](https://www.frontendmentor.io/challenges/bento-grid-RMydElrlOj).
 
 [**View the live demo**](https://bento-responsive.netlify.app/)
 
@@ -13,8 +13,8 @@ A mobile-first social media dashboard built for the [Frontend Mentor Bento Grid 
     <th scope="col">Desktop</th>
   </tr>
   <tr>
-        <td><img src="./screenshots/mobile.png" alt="Mobile view of the bento grid" width="110"></td>
-        <td><img src="./screenshots/tablet.png" alt="Tablet view of the bento grid" width="170"></td>
+        <td><img src="./screenshots/mobile.png" alt="Mobile view of the bento grid" width="150"></td>
+        <td><img src="./screenshots/tablet.png" alt="Tablet view of the bento grid" width="240"></td>
         <td><img src="./screenshots/desktop.png" alt="Desktop view of the bento grid" width="460"></td>
 
   </tr>
@@ -32,4 +32,4 @@ The page uses one column on narrow screens, two columns above 400px, and four co
 
 ## Author
 
-[lokyi7647647 on GitHub](https://github.com/lokyi7647647)
+lokyi7647647 [GitHub](https://github.com/lokyi7647647)
