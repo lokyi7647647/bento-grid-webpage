@@ -1,6 +1,6 @@
 # Responsive Bento Grid
 
-A social media scheduling layout challenged by [Frontend Mentor](https://www.frontendmentor.io/challenges/bento-grid-RMydElrlOj).
+A grid layout showcasing social media management features, built as my solution to the [Frontend Mentor challenge](https://www.frontendmentor.io/challenges/bento-grid-RMydElrlOj).
 
 [**View the live demo**](https://bento-responsive.netlify.app/)
 
